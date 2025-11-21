@@ -17,6 +17,6 @@
         "vue": "^3.4.27"
     },
     "dependencies": {
-        "vue-loader": "^15.9.6"
+        "vue-loader": "^15.11.1"
     }
 }
